@@ -1,0 +1,139 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "days_ago": 0,
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "days_ago": 3,
+      "is_read": true
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "days_ago": 0,
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "days_ago": 5,
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "days_ago": 1,
+      "is_read": true,
+      "link": "https://example.com/recordings/english-class"
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত",
+      "body_en": "The Model Test 2 routine is out. Check dates and rooms before you plan your week.",
+      "body_bn": "মডেল টেস্ট ২-এর রুটিন প্রকাশিত হয়েছে। সপ্তাহের পরিকল্পনার আগে তারিখ ও কক্ষ দেখে নিন।",
+      "published_at": "08:10:00",
+      "days_ago": 0,
+      "is_read": false,
+      "link": "https://example.com/exams/model-test-2-routine"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যোগ হয়েছে",
+      "body_en": "A live Physics revision class has been added for Thursday at 8 PM.",
+      "body_bn": "বৃহস্পতিবার রাত ৮টায় পদার্থবিজ্ঞানের একটি লাইভ রিভিশন ক্লাস যোগ করা হয়েছে।",
+      "published_at": "14:20:00",
+      "days_ago": 1,
+      "is_read": false
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "ফি-এর অনুস্মারক",
+      "body_en": "Please pay this month's tuition fee by the 10th to avoid a late charge.",
+      "body_bn": "দেরি ফি এড়াতে অনুগ্রহ করে এই মাসের বেতন ১০ তারিখের মধ্যে পরিশোধ করুন।",
+      "published_at": "10:00:00",
+      "days_ago": 6,
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Quiz results published",
+      "title_bn": "কুইজের ফলাফল প্রকাশিত",
+      "body_en": "Your Chemistry quiz results are now available in the results tab.",
+      "body_bn": "আপনার রসায়ন কুইজের ফলাফল এখন ফলাফল ট্যাবে পাওয়া যাচ্ছে।",
+      "published_at": "13:15:00",
+      "days_ago": 2,
+      "is_read": false
+    },
+    {
+      "id": "n_010",
+      "category": "general",
+      "title_en": "Library hours changed",
+      "title_bn": "লাইব্রেরির সময় পরিবর্তন",
+      "body_en": "The library will stay open until 8 PM during exam week.",
+      "body_bn": "পরীক্ষার সপ্তাহে লাইব্রেরি রাত ৮টা পর্যন্ত খোলা থাকবে।",
+      "published_at": "09:00:00",
+      "days_ago": 4,
+      "is_read": false
+    },
+    {
+      "id": "n_011",
+      "category": "classes",
+      "title_en": "Assignment due Friday",
+      "title_bn": "শুক্রবার অ্যাসাইনমেন্ট জমার শেষ দিন",
+      "body_en": "Submit the Biology assignment by Friday noon. Late work loses marks.",
+      "body_bn": "জীববিজ্ঞান অ্যাসাইনমেন্ট শুক্রবার দুপুরের মধ্যে জমা দিন। দেরিতে জমা দিলে নম্বর কাটা যাবে।",
+      "published_at": "15:40:00",
+      "days_ago": 2,
+      "is_read": true
+    },
+    {
+      "id": "n_012",
+      "category": "exams",
+      "title_en": "Admit card ready",
+      "title_bn": "প্রবেশপত্র প্রস্তুত",
+      "body_en": "Download your admit card from the profile page before the exam.",
+      "body_bn": "পরীক্ষার আগে প্রোফাইল পাতা থেকে আপনার প্রবেশপত্র ডাউনলোড করুন।",
+      "published_at": "12:30:00",
+      "days_ago": 9,
+      "is_read": true,
+      "link": "https://example.com/profile/admit-card"
+    }
+  ]
+}

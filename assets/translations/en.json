@@ -1,0 +1,53 @@
+{
+  "app_title": "Notices",
+  "mark_all_read": "Mark all read",
+  "language_switch": "Switch language",
+  "new": "New",
+  "retry": "Retry",
+  "filter": {
+    "all": "All",
+    "unread": "Unread"
+  },
+  "category": {
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "time": {
+    "just_now": "Just now",
+    "minutes_ago": "{} min ago",
+    "hours_ago": "{} h ago",
+    "yesterday": "Yesterday"
+  },
+  "a11y": {
+    "read": "Read",
+    "unread_count": "{} unread notices",
+    "loading": "Loading notices"
+  },
+  "empty": {
+    "title": "No notices yet",
+    "body": "New notices from your school show up here."
+  },
+  "caught_up": {
+    "title": "You're all caught up",
+    "body": "You have no unread notices."
+  },
+  "no_match": {
+    "title": "Nothing here",
+    "body": "There are no notices in this category."
+  },
+  "error": {
+    "title": "Couldn't load notices",
+    "body": "Check your connection and try again."
+  },
+  "save_failed": "Couldn't mark as read",
+  "save_failed_all": "Couldn't mark all as read",
+  "refresh_failed": "Couldn't refresh. Pull down to try again.",
+  "attachment_mock": "This is a demo link, so it isn't opened.",
+  "debug": {
+    "title": "Debug tools",
+    "fail_load": "Fail the next load",
+    "fail_save": "Fail the next save",
+    "serve_empty": "Serve an empty list"
+  }
+}
